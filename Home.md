@@ -26,6 +26,11 @@ Welcome to the webcloud_icp1 wiki!
 ![merge](https://raw.githubusercontent.com/kvramyasri/webcloud_icp1/main/Images/Screen%20Shot%202021-08-29%20at%208.27.18%20PM.png)
 # Close the request
 ![close](https://github.com/kvramyasri/webcloud_icp1/blob/main/Images/Screen%20Shot%202021-08-29%20at%209.07.47%20PM.png)
+
+# Create an issue regarding the pull request
+![issue](https://github.com/kvramyasri/webcloud_icp1/blob/main/Images/Screen%20Shot%202021-08-29%20at%209.11.32%20PM.png) 
+![issuepullrequest](https://raw.githubusercontent.com/kvramyasri/webcloud_icp1/main/Images/Screen%20Shot%202021-08-29%20at%209.11.48%20PM.png)
+
 # Fork any existing repository 
 ![fork](https://raw.githubusercontent.com/kvramyasri/webcloud_icp1/main/Images/Screen%20Shot%202021-08-29%20at%208.58.00%20PM.png)
 
